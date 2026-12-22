@@ -1,0 +1,75 @@
+:root{--bg:#0f1420;--card:#171e2e;--fg:#e8ecf4;--muted:#9aa7bd;--accent:#ffb020;
+--accent2:#4f8cff;--line:#232d42;--ok:#3ecf8e;--miss:#ff6b6b;--weekend:#9d7bff}
+*{box-sizing:border-box}
+body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+background:var(--bg);color:var(--fg);line-height:1.55}
+a{color:var(--accent2);text-decoration:none}
+.wrap{max-width:960px;margin:0 auto;padding:0 16px}
+.nav{display:flex;gap:18px;align-items:center;padding:14px 0;flex-wrap:wrap}
+.nav-logo{font-weight:800;color:var(--fg);font-size:1.1rem;margin-right:6px}
+.nav a:not(.nav-logo){color:var(--muted);font-size:.95rem}
+.nav a:hover{color:var(--fg)}
+.hero{padding:32px 0 8px}
+h1{font-size:1.7rem;line-height:1.25;margin:0 0 12px}
+.lede{color:var(--muted);font-size:1.05rem}
+.steps{color:var(--muted);padding-left:20px;margin:12px 0}
+.badges{display:flex;gap:10px;flex-wrap:wrap;margin:16px 0}
+.badge{border:1px solid var(--line);border-radius:999px;padding:6px 12px;
+font-size:.85rem;color:var(--muted)}
+.badge-free{border-color:var(--accent);color:var(--accent)}
+.cta{display:flex;gap:12px;flex-wrap:wrap;margin:20px 0}
+.btn{display:inline-block;padding:12px 22px;border-radius:10px;font-weight:700}
+.btn-primary{background:var(--accent);color:#141414}
+.btn-secondary{border:1px solid var(--accent2);color:var(--accent2)}
+section{margin:28px 0}
+h2{font-size:1.25rem;margin:0 0 12px}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px}
+.card h3{margin:0 0 8px;font-size:1.4rem;color:var(--accent)}
+.card p{margin:0;color:var(--muted)}
+.days{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:12px}
+.day{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px}
+.day-head{display:flex;justify-content:space-between;margin-bottom:8px}
+.day-date{font-weight:800}
+.day-count{color:var(--muted)}
+.day-stars{display:flex;flex-direction:column;gap:4px;font-size:.92rem}
+.day-stars span{font-variant-numeric:tabular-nums}
+.day-calls{margin-top:8px;color:var(--muted);font-size:.88rem;
+border-top:1px dashed var(--line);padding-top:8px}
+.bar-row{display:grid;grid-template-columns:64px 1fr 40px;align-items:center;
+gap:10px;margin:6px 0}
+.bar-label{color:var(--muted);font-variant-numeric:tabular-nums}
+.bar-track{background:var(--card);border-radius:6px;height:18px;overflow:hidden}
+.bar{display:block;height:100%;background:var(--accent2);border-radius:6px}
+.bar-row.peak .bar{background:var(--accent)}
+.bar-row.weekend .bar{background:var(--weekend)}
+.bar-row.zero .bar-label{opacity:.5}
+.bar-count{text-align:right;font-variant-numeric:tabular-nums;color:var(--muted)}
+.minutes{display:flex;gap:8px;flex-wrap:wrap}
+.minutes span{background:var(--card);border:1px solid var(--line);border-radius:8px;
+padding:4px 10px;font-size:.88rem;font-variant-numeric:tabular-nums}
+table.weeks{width:100%;border-collapse:collapse;font-size:.92rem}
+table.weeks th,table.weeks td{border-bottom:1px solid var(--line);padding:8px 6px;
+text-align:left}
+.footnote{color:var(--muted);font-size:.82rem}
+ol.top{padding-left:22px}
+ol.top li{margin:4px 0}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;
+margin:16px 0}
+.stat{background:var(--card);border:1px solid var(--line);border-radius:12px;
+padding:14px;text-align:center}
+.stat b{display:block;font-size:1.6rem;color:var(--accent)}
+.stat span{color:var(--muted);font-size:.85rem}
+.cases{list-style:none;padding:0;margin:12px 0;display:flex;flex-direction:column;gap:8px}
+.case{display:flex;gap:10px;flex-wrap:wrap;background:var(--card);
+border:1px solid var(--line);border-radius:10px;padding:10px 14px;align-items:center}
+.case-when{color:var(--muted);font-variant-numeric:tabular-nums;min-width:90px}
+.case-who{font-weight:600}
+.case-prize{margin-left:auto;font-weight:700}
+.case-mark{font-size:.85rem;padding:2px 8px;border-radius:999px}
+.case-mark.ok{color:var(--ok);border:1px solid var(--ok)}
+.case-mark.miss{color:var(--miss);border:1px solid var(--miss)}
+footer{border-top:1px solid var(--line);margin-top:36px;padding:20px 0 30px;
+color:var(--muted);font-size:.85rem}
+.footer-links{display:flex;gap:16px;flex-wrap:wrap;margin-bottom:10px}
+@media (max-width:600px){h1{font-size:1.35rem}.case-prize{margin-left:0}}
