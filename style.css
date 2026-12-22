@@ -208,9 +208,32 @@ footer{border-top:1px solid var(--border);margin-top:40px;padding:22px 0 34px;
 .footer-links a{color:var(--dim);font-weight:600}
 .footer-links a:hover{color:var(--text);opacity:1}
 
+/* Ссылки на внутренние страницы под блоком дней */
+.next{display:flex;gap:12px;flex-wrap:wrap}
+.next-link{flex:1;min-width:250px;background:var(--card);border:1px solid var(--border);
+  border-radius:var(--radius);padding:16px 18px;font-weight:700;color:var(--text);
+  box-shadow:var(--shadow)}
+.next-link:hover{border-color:var(--accent);opacity:1}
+
+/* Карточки станций на хабe */
+.station{display:flex;flex-direction:column;gap:8px}
+a.station{color:var(--text)}
+a.station:hover{opacity:.95}
+.station-head{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.flag{font-size:1.3rem}
+.station-country{color:var(--dim);font-size:.85rem;font-weight:600}
+.badge-live,.badge-soon{margin-left:auto;border-radius:999px;padding:3px 10px;
+  font-size:.75rem;font-weight:700}
+.badge-live{background:var(--ok-soft);color:var(--ok)}
+.badge-soon{background:var(--warn-soft);color:var(--warn)}
+.station h3{margin:0;font-size:1.4rem}
+.station p{margin:0;color:var(--dim);font-size:.95rem}
+.station-btn{align-self:flex-start;margin-top:6px}
+
 @media (max-width:640px){
   .nav{flex-wrap:wrap;border-radius:24px;padding:10px 14px}
   .nav-links{order:3;width:100%;margin-left:0;justify-content:space-between}
   .btn{width:100%;text-align:center}
   .case-prize{margin-left:0}
+  .next-link{min-width:100%}
 }
