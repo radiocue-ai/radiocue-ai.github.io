@@ -1,12 +1,413 @@
 <!DOCTYPE html>
 <html lang="ru">
 <head>
-<meta charset="utf-8">
-<meta http-equiv="refresh" content="0; url=/">
-<link rel="canonical" href="https://radiocue-ai.github.io/">
-<title>Страница переехала — Radiocue</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Energy FM — Звезда часа и Энерджи Кэшбэк | Radiocue</title>
+  <meta name="description" content="Лента прошедших дней игры «Звезда часа» на Energy FM: какие артисты звучали утром, днём и вечером, и как проходили звонки слушателям.">
+  <link rel="canonical" href="https://radiocue-ai.github.io/ru/energy/">
+  <link rel="stylesheet" href="/assets/style.css">
+  <script>
+    (function () {
+      try {
+        var saved = localStorage.getItem("radiocue-theme");
+        var prefersDark = window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches;
+        document.documentElement.setAttribute("data-theme", saved || (prefersDark ? "dark" : "light"));
+      } catch (e) {}
+    })();
+  </script>
+  <!-- Yandex.Metrika counter -->
+  <script type="text/javascript">
+     (function(m,e,t,r,i,k,a){m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};
+     m[i].l=1*new Date();
+     for (var j = 0; j < document.scripts.length; j++) {if (document.scripts[j].src === r) { return; }}
+     k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a)})
+     (window, document, "script", "https://mc.yandex.ru/metrika/tag.js", "ym");
+
+     ym(115278759, "init", {
+          clickmap:true,
+          trackLinks:true,
+          accurateTrackBounce:true,
+          webvisor:true
+     });
+  </script>
+  <noscript><div><img src="https://mc.yandex.ru/watch/115278759" style="position:absolute; left:-9999px;" alt="" /></div></noscript>
+  <!-- /Yandex.Metrika counter -->
 </head>
 <body>
-<p>Страница переехала: <a href="/">/</a></p>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="/">
+        <span class="brand-mark" aria-hidden="true">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M4.9 19.1C1 15.2 1 8.8 4.9 4.9"/>
+            <path d="M7.8 16.2c-2.3-2.3-2.3-6.1 0-8.5"/>
+            <circle cx="12" cy="12" r="2"/>
+            <path d="M16.2 7.8c2.3 2.3 2.3 6.1 0 8.5"/>
+            <path d="M19.1 4.9C23 8.8 23 15.2 19.1 19.1"/>
+          </svg>
+        </span>
+        <span>Radiocue</span>
+      </a>
+      <div class="nav-wrap">
+        <nav class="main-nav" id="main-nav" aria-label="Основная навигация">
+          <a href="/">Главная</a>
+          <a href="/ru/energy/" aria-current="page">Energy FM</a>
+          <a href="/ru/energy/analytics.html">Аналитика</a>
+          <a href="/ru/energy/winners.html">Звонки</a>
+        </nav>
+        <button class="icon-btn" id="theme-toggle" type="button" aria-label="Переключить тему">
+          <svg id="icon-sun" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:none">
+            <circle cx="12" cy="12" r="4"/>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/>
+          </svg>
+          <svg id="icon-moon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>
+          </svg>
+        </button>
+        <button class="icon-btn menu-toggle" id="menu-toggle" type="button" aria-label="Открыть меню" aria-expanded="false">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+            <path d="M4 7h16M4 12h16M4 17h16"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <div class="container">
+      <nav class="breadcrumb" aria-label="Хлебные крошки">
+        <a href="/">Главная</a>
+        <span>/</span>
+        <span>Energy FM</span>
+      </nav>
+
+      <section class="hero">
+        <span class="eyebrow">Energy FM · «Звезда часа» / «Энерджи Кэшбэк»</span>
+        <h1>Узнавайте «Звезду часа» вовремя, чтобы умножить приз ×10</h1>
+        <p>
+          В игре на Energy FM ведущий звонит зарегистрированным участникам: чтобы увеличить денежный приз в 10 раз,
+          достаточно взять трубку и назвать «Звезду часа», звучавшую в эфире. Бот сам следит за эфиром и присылает
+          артиста в Telegram сразу, как он прозвучит, а перед звонком ведущего приходит напоминание.
+        </p>
+        <div class="btn-row">
+          <a class="btn btn-primary" href="https://t.me/EnergyCashRobot?start=site" target="_blank" rel="noopener noreferrer">Открыть бота бесплатно</a>
+          <a class="btn btn-secondary" href="https://t.me/zvezda_chasa_radar" target="_blank" rel="noopener noreferrer">Канал со статистикой</a>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="quick-links">
+          <a class="link-card" href="/ru/energy/analytics.html">
+            <div>
+              <strong>Когда чаще бывает игра и топ-10 звёзд</strong>
+              <span>График по часам суток, разница между буднями и выходными, сводка по неделям</span>
+            </div>
+            <span class="link-arrow" aria-hidden="true">→</span>
+          </a>
+          <a class="link-card" href="/ru/energy/winners.html">
+            <div>
+              <strong>Истории реальных звонков</strong>
+              <span>Кто из слушателей выиграл ×10, кто забрал обычный приз и сколько призов сгорает</span>
+            </div>
+            <span class="link-arrow" aria-hidden="true">→</span>
+          </a>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="section-header">
+          <div>
+            <h2 class="section-title">Последние завершённые дни</h2>
+            <p class="section-sub">Какие звёзды звучали в утреннем, дневном и вечернем эфире</p>
+          </div>
+          <span class="badge badge-neutral">12.12 — 21.12.2026</span>
+        </div>
+
+        <div class="day-list">
+          <article class="day-card">
+            <div class="day-head">
+              <h3 class="day-title">21.12, понедельник</h3>
+              <span class="badge badge-accent">4 звезды</span>
+            </div>
+            <div class="day-stars">
+              <div class="star-chip">
+                <span class="star-time">07:00 · Утро</span>
+                <span class="star-name">Maroon 5</span>
+              </div>
+              <div class="star-chip">
+                <span class="star-time">10:00 · Утро</span>
+                <span class="star-name">Katy Perry</span>
+              </div>
+              <div class="star-chip">
+                <span class="star-time">14:00 · День</span>
+                <span class="star-name">Miley Cyrus</span>
+              </div>
+              <div class="star-chip">
+                <span class="star-time">18:00 · Вечер</span>
+                <span class="star-name">Shakira</span>
+              </div>
+            </div>
+            <div class="day-calls">
+              <span class="day-calls-label">Звонки дня:</span>
+              <span class="badge badge-green">Выиграл ×10: 1</span>
+              <span class="badge badge-amber">Забрал обычный приз (не назвал звезду): 1</span>
+              <span class="badge badge-amber">Забрал обычный приз (не успел ответить): 1</span>
+              <span class="badge badge-red">Не взял трубку: 1</span>
+            </div>
+          </article>
+
+          <article class="day-card">
+            <div class="day-head">
+              <h3 class="day-title">20.12, воскресенье</h3>
+              <span class="badge badge-accent">3 звезды</span>
+            </div>
+            <div class="day-stars">
+              <div class="star-chip">
+                <span class="star-time">09:00 · Утро</span>
+                <span class="star-name">Lady GaGa</span>
+              </div>
+              <div class="star-chip">
+                <span class="star-time">13:00 · День</span>
+                <span class="star-name">Pink</span>
+              </div>
+              <div class="star-chip">
+                <span class="star-time">16:00 · День</span>
+                <span class="star-name">Ed Sheeran</span>
+              </div>
+            </div>
+            <div class="day-calls">
+              <span class="day-calls-label">Звонки дня:</span>
+              <span class="badge badge-red">Не взял трубку: 3</span>
+            </div>
+          </article>
+
+          <article class="day-card">
+            <div class="day-head">
+              <h3 class="day-title">19.12, суббота</h3>
+              <span class="badge badge-accent">3 звезды</span>
+            </div>
+            <div class="day-stars">
+              <div class="star-chip">
+                <span class="star-time">10:00 · Утро</span>
+                <span class="star-name">Rihanna</span>
+              </div>
+              <div class="star-chip">
+                <span class="star-time">15:00 · День</span>
+                <span class="star-name">Jason Derulo</span>
+              </div>
+              <div class="star-chip">
+                <span class="star-time">18:00 · Вечер</span>
+                <span class="star-name">Black Eyed Peas</span>
+              </div>
+            </div>
+            <div class="day-calls">
+              <span class="day-calls-label">Звонки дня:</span>
+              <span class="badge badge-amber">Забрал обычный приз (не назвал звезду): 1</span>
+              <span class="badge badge-red">Не взял трубку: 2</span>
+            </div>
+          </article>
+
+          <article class="day-card">
+            <div class="day-head">
+              <h3 class="day-title">18.12, пятница</h3>
+              <span class="badge badge-accent">4 звезды</span>
+            </div>
+            <div class="day-stars">
+              <div class="star-chip">
+                <span class="star-time">07:00 · Утро</span>
+                <span class="star-name">The Weeknd</span>
+              </div>
+              <div class="star-chip">
+                <span class="star-time">11:00 · Утро</span>
+                <span class="star-name">Coldplay</span>
+              </div>
+              <div class="star-chip">
+                <span class="star-time">16:00 · День</span>
+                <span class="star-name">Taylor Swift</span>
+              </div>
+              <div class="star-chip">
+                <span class="star-time">20:00 · Вечер</span>
+                <span class="star-name">Dua Lipa</span>
+              </div>
+            </div>
+            <div class="day-calls">
+              <span class="day-calls-label">Звонки дня:</span>
+              <span class="badge badge-green">Выиграл ×10: 1</span>
+              <span class="badge badge-amber">Забрал обычный приз (не назвал звезду): 2</span>
+              <span class="badge badge-red">Не взял трубку: 1</span>
+            </div>
+          </article>
+
+          <article class="day-card">
+            <div class="day-head">
+              <h3 class="day-title">17.12, четверг</h3>
+              <span class="badge badge-accent">4 звезды</span>
+            </div>
+            <div class="day-stars">
+              <div class="star-chip">
+                <span class="star-time">07:00 · Утро</span>
+                <span class="star-name">Miley Cyrus</span>
+              </div>
+              <div class="star-chip">
+                <span class="star-time">10:00 · Утро</span>
+                <span class="star-name">Ed Sheeran</span>
+              </div>
+              <div class="star-chip">
+                <span class="star-time">14:00 · День</span>
+                <span class="star-name">Lady GaGa</span>
+              </div>
+              <div class="star-chip">
+                <span class="star-time">18:00 · Вечер</span>
+                <span class="star-name">Ava Max</span>
+              </div>
+            </div>
+            <div class="day-calls">
+              <span class="day-calls-label">Звонки дня:</span>
+              <span class="badge badge-red">Не взял трубку: 1</span>
+            </div>
+          </article>
+
+          <article class="day-card">
+            <div class="day-head">
+              <h3 class="day-title">16.12, среда</h3>
+              <span class="badge badge-accent">2 звезды</span>
+            </div>
+            <div class="day-stars">
+              <div class="star-chip">
+                <span class="star-time">15:00 · День</span>
+                <span class="star-name">Maroon 5</span>
+              </div>
+              <div class="star-chip">
+                <span class="star-time">20:00 · Вечер</span>
+                <span class="star-name">David Guetta</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="day-card">
+            <div class="day-head">
+              <h3 class="day-title">15.12, вторник</h3>
+              <span class="badge badge-accent">2 звезды</span>
+            </div>
+            <div class="day-stars">
+              <div class="star-chip">
+                <span class="star-time">07:00 · Утро</span>
+                <span class="star-name">OneRepublic</span>
+              </div>
+              <div class="star-chip">
+                <span class="star-time">10:00 · Утро</span>
+                <span class="star-name">Jason Derulo</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="day-card">
+            <div class="day-head">
+              <h3 class="day-title">14.12, понедельник</h3>
+              <span class="badge badge-accent">3 звезды</span>
+            </div>
+            <div class="day-stars">
+              <div class="star-chip">
+                <span class="star-time">08:00 · Утро</span>
+                <span class="star-name">Justin Timberlake</span>
+              </div>
+              <div class="star-chip">
+                <span class="star-time">11:00 · Утро</span>
+                <span class="star-name">The Weeknd</span>
+              </div>
+              <div class="star-chip">
+                <span class="star-time">19:00 · Вечер</span>
+                <span class="star-name">Ed Sheeran</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="day-card">
+            <div class="day-head">
+              <h3 class="day-title">13.12, воскресенье</h3>
+              <span class="badge badge-accent">2 звезды</span>
+            </div>
+            <div class="day-stars">
+              <div class="star-chip">
+                <span class="star-time">10:00 · Утро</span>
+                <span class="star-name">Taylor Swift</span>
+              </div>
+              <div class="star-chip">
+                <span class="star-time">13:00 · День</span>
+                <span class="star-name">Coldplay</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="day-card">
+            <div class="day-head">
+              <h3 class="day-title">12.12, суббота</h3>
+              <span class="badge badge-accent">3 звезды</span>
+            </div>
+            <div class="day-stars">
+              <div class="star-chip">
+                <span class="star-time">09:00 · Утро</span>
+                <span class="star-name">Ed Sheeran</span>
+              </div>
+              <div class="star-chip">
+                <span class="star-time">15:00 · День</span>
+                <span class="star-name">Katy Perry</span>
+              </div>
+              <div class="star-chip">
+                <span class="star-time">18:00 · Вечер</span>
+                <span class="star-name">David Guetta</span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <a class="brand" href="/">
+            <span class="brand-mark" aria-hidden="true">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M4.9 19.1C1 15.2 1 8.8 4.9 4.9"/>
+                <path d="M7.8 16.2c-2.3-2.3-2.3-6.1 0-8.5"/>
+                <circle cx="12" cy="12" r="2"/>
+                <path d="M16.2 7.8c2.3 2.3 2.3 6.1 0 8.5"/>
+                <path d="M19.1 4.9C23 8.8 23 15.2 19.1 19.1"/>
+              </svg>
+            </span>
+            <span>Radiocue</span>
+          </a>
+          <p>Сервис подсказок и статистики по радиовикторинам для слушателей в России.</p>
+        </div>
+        <div class="footer-cols">
+          <div class="footer-col">
+            <h4>Разделы сайта</h4>
+            <ul>
+              <li><a href="/">Главная</a></li>
+              <li><a href="/ru/energy/">Energy FM</a></li>
+              <li><a href="/ru/energy/analytics.html">Когда бывает игра</a></li>
+              <li><a href="/ru/energy/winners.html">Истории звонков</a></li>
+            </ul>
+          </div>
+          <div class="footer-col">
+            <h4>Telegram</h4>
+            <ul>
+              <li><a href="https://t.me/EnergyCashRobot?start=site" target="_blank" rel="noopener noreferrer">Открыть бота бесплатно</a></li>
+              <li><a href="https://t.me/zvezda_chasa_radar" target="_blank" rel="noopener noreferrer">Канал со статистикой</a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+      <p class="footer-disclaimer">
+        Независимый сервис уведомлений по открытым эфирам. Не является официальным сайтом и не связан с радиостанциями. На время тестирования доступ к боту бесплатный для всех.
+      </p>
+    </div>
+  </footer>
+
+  <script src="/assets/app.js"></script>
 </body>
 </html>
